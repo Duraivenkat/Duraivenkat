@@ -9,9 +9,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Duraivenkat&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Automation%20Test%20Engineer%20%7C%20QA%20Enthusiast&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 
 <!-- ── TYPING ANIMATION ── -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9EF7&center=true&vCenter=true&width=600&lines=🔍+Automation+Test+Engineer;☕+Java+%7C+Selenium+%7C+TestNG+Expert;🧪+Building+Robust+QA+Frameworks;🚀+Fresher+%7C+Open+to+QA+Opportunities" alt="Typing SVG" />
-</a>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Automation+Test+Engineer;Java+%7C+Selenium+%7C+TestNG;Playwright+%7C+REST+Assured;Always+Learning+New+Technologies" />
+</p>
 
 <br/>
 
